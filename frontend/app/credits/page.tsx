@@ -28,6 +28,15 @@ export default function CreditsPage() {
 
       <section className="flex flex-1 flex-col items-center justify-center px-6 pb-24 pt-8 text-center">
         <h1 className="font-display text-2xl sm:text-3xl">credits</h1>
+        <p className="mt-4 text-sm text-ink/60">
+          A project of{" "}
+          <Link
+            href="https://mediumandmessage.com/?utm_source=birdbybird&utm_medium=referral"
+            className="underline underline-offset-2 hover:text-ink"
+          >
+            Medium &amp; Message
+          </Link>.
+        </p>
         <p className="mt-4 text-sm text-ink/60">birds by crosspixel via vecteezy</p>
       </section>
     </main>
